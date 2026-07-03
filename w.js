@@ -6,7 +6,7 @@ const cityname= document.getElementById("city-name");
 const tempinfo= document.getElementById("temperature");
 const descinfo= document.getElementById("description");
 const errorinfo= document.getElementById("error-message");
-const myapikey="a7a7df367eebfeeb5399247dd50558d3";
+const myapikey="Enter your api key";
     getweinput.addEventListener("click",async()=>{
         const city=cityinput.value.trim();
         if(!city) return displayerror() ;
